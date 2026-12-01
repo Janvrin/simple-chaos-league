@@ -762,7 +762,7 @@ def calculate_players(scores):
         for team_id, team_data in week_data["teams"].items():
             for player_id, player_data in team_data["players"].items():
                 if player_id not in players:
-                    players[player_id] = {"total": 0, "high": float("-inf"), "owner": team_id, "name": player_map.get(player_id, {}).get("first_name") + " " + player_map.get(player_id, {}).get("last_name", "")}
+                    players[player_id] = {"total": 0, "high": float("-inf"), "owner": team_id, "name": player_map.get(player_id, {}).get("first_name", "") + " " + player_map.get(player_id, {}).get("last_name", "")}
                 players[player_id]["total"] += player_data["total"]
                 players[player_id]["total"] = round(players[player_id]["total"], 2)
                 if players[player_id]["high"] < player_data["total"]:
@@ -787,7 +787,7 @@ def resolve_nfl_id(internal_id: str) -> str:
         if not players_df_row.empty:
             return players_df_row.iloc[0]["gsis_id"]
     if ids.get("last_name") and ids.get("first_name"):
-        players_df_row = players_df[(players_df["last_name"] == ids["last_name"]) & ((players_df["first_name"] == ids["first_name"].split()[0]) | (players_df["common_first_name"] == ids["first_name"].split()[0]))]
+        players_df_row = players_df[(players_df["last_name"] == ids["last_name"].split()[0]) & ((players_df["first_name"] == ids["first_name"].split()[0]) | (players_df["common_first_name"] == ids["first_name"].split()[0]))]
         if not players_df_row.empty:
             return players_df_row.iloc[0]["gsis_id"]
     if ids.get("full_name"):
