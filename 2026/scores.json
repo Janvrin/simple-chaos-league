@@ -580,7 +580,7 @@
             }
           },
           "total": 157.43,
-          "result": "WIN"
+          "result": "LOSS"
         },
         "2": {
           "players": {
@@ -3679,7 +3679,7 @@
               "position": "BENCH"
             },
             "13743": {
-              "total": 0.0,
+              "total": 0,
               "breakdown": [],
               "position": "BENCH"
             },
@@ -4354,9 +4354,35 @@
               "position": "BENCH"
             },
             "11628": {
-              "total": 0.0,
-              "breakdown": [],
-              "position": "BENCH"
+              "total": 15.48,
+              "breakdown": [
+                {
+                  "rule_id": -1,
+                  "description": "33 receiving yards",
+                  "score": 3.3
+                },
+                {
+                  "rule_id": -1,
+                  "description": "1 receptions",
+                  "score": 1
+                },
+                {
+                  "rule_id": 2,
+                  "description": "1 receptions for a bird team",
+                  "score": 1
+                },
+                {
+                  "rule_id": 5,
+                  "description": "33.0 yard reception",
+                  "score": 14.3
+                },
+                {
+                  "rule_id": 1,
+                  "description": "79.0% offensive snaps",
+                  "score": -4.12
+                }
+              ],
+              "position": "WR"
             },
             "120": {
               "total": 0.0,
@@ -4611,7 +4637,7 @@
                   "score": -29.0
                 }
               ],
-              "position": "WR"
+              "position": "WR/RB/TE"
             },
             "6491": {
               "total": 0.0,
@@ -4676,8 +4702,59 @@
               "position": "BENCH"
             },
             "8151": {
-              "total": 0.0,
-              "breakdown": [],
+              "total": 38.69,
+              "breakdown": [
+                {
+                  "rule_id": -1,
+                  "description": "173 rushing yards",
+                  "score": 17.3
+                },
+                {
+                  "rule_id": -1,
+                  "description": "1 rushing TDs",
+                  "score": 6
+                },
+                {
+                  "rule_id": -1,
+                  "description": "18 receiving yards",
+                  "score": 1.8
+                },
+                {
+                  "rule_id": -1,
+                  "description": "1 receiving TDs",
+                  "score": 6
+                },
+                {
+                  "rule_id": -1,
+                  "description": "3 receptions",
+                  "score": 3
+                },
+                {
+                  "rule_id": 0,
+                  "description": "6 timeouts remaining during TD",
+                  "score": -6
+                },
+                {
+                  "rule_id": 0,
+                  "description": "6 timeouts remaining during TD",
+                  "score": -6
+                },
+                {
+                  "rule_id": 5,
+                  "description": "28.0 yard rush",
+                  "score": 12.8
+                },
+                {
+                  "rule_id": 5,
+                  "description": "60.0 yard TD rush",
+                  "score": 22.0
+                },
+                {
+                  "rule_id": 1,
+                  "description": "68.0% offensive snaps",
+                  "score": -18.21
+                }
+              ],
               "position": "BENCH"
             },
             "8155": {
@@ -4840,8 +4917,8 @@
               "position": "WR"
             }
           },
-          "total": 144.95,
-          "result": "LOSS"
+          "total": 160.43,
+          "result": "WIN"
         },
         "8": {
           "players": {
@@ -7567,7 +7644,7 @@
             }
           },
           "total": 85.9,
-          "result": "WIN"
+          "result": "LOSS"
         },
         "4": {
           "players": {
@@ -9171,7 +9248,7 @@
               "position": "K"
             },
             "13743": {
-              "total": 0.0,
+              "total": 0,
               "breakdown": [],
               "position": "BENCH"
             },
@@ -9886,8 +9963,24 @@
               "position": "BENCH"
             },
             "11628": {
-              "total": 0.0,
-              "breakdown": [],
+              "total": 0,
+              "breakdown": [
+                {
+                  "rule_id": 2,
+                  "description": "0 receptions for a bird team",
+                  "score": 0
+                },
+                {
+                  "rule_id": 1,
+                  "description": "74.0% offensive snaps",
+                  "score": 0.0
+                },
+                {
+                  "rule_id": 6,
+                  "description": "Team lost",
+                  "score": -0.0
+                }
+              ],
               "position": "BENCH"
             },
             "120": {
@@ -10213,9 +10306,35 @@
               "position": "K"
             },
             "8151": {
-              "total": 0.0,
-              "breakdown": [],
-              "position": "BENCH"
+              "total": 30.34,
+              "breakdown": [
+                {
+                  "rule_id": -1,
+                  "description": "117 rushing yards",
+                  "score": 11.7
+                },
+                {
+                  "rule_id": -1,
+                  "description": "61 receiving yards",
+                  "score": 6.1
+                },
+                {
+                  "rule_id": -1,
+                  "description": "6 receptions",
+                  "score": 6
+                },
+                {
+                  "rule_id": 5,
+                  "description": "22.0 yard reception",
+                  "score": 13.2
+                },
+                {
+                  "rule_id": 1,
+                  "description": "82.0% offensive snaps",
+                  "score": -6.66
+                }
+              ],
+              "position": "RB"
             },
             "8155": {
               "total": 0,
@@ -10321,8 +10440,8 @@
               "position": "BENCH"
             }
           },
-          "total": 70.18,
-          "result": "LOSS"
+          "total": 100.52,
+          "result": "WIN"
         },
         "8": {
           "players": {
@@ -14526,7 +14645,7 @@
               "position": "BENCH"
             },
             "13743": {
-              "total": 0.0,
+              "total": 0,
               "breakdown": [],
               "position": "BENCH"
             },
@@ -15226,8 +15345,34 @@
               "position": "BENCH"
             },
             "11628": {
-              "total": 0.0,
-              "breakdown": [],
+              "total": 0,
+              "breakdown": [
+                {
+                  "rule_id": -1,
+                  "description": "40 receiving yards",
+                  "score": 4.0
+                },
+                {
+                  "rule_id": -1,
+                  "description": "3 receptions",
+                  "score": 3
+                },
+                {
+                  "rule_id": 2,
+                  "description": "3 receptions for a bird team",
+                  "score": 3
+                },
+                {
+                  "rule_id": 1,
+                  "description": "77.0% offensive snaps",
+                  "score": -2.3
+                },
+                {
+                  "rule_id": 6,
+                  "description": "Team lost",
+                  "score": -7.7
+                }
+              ],
               "position": "BENCH"
             },
             "120": {
@@ -15543,9 +15688,55 @@
               "position": "BENCH"
             },
             "8151": {
-              "total": 0.0,
-              "breakdown": [],
-              "position": "BENCH"
+              "total": 17.16,
+              "breakdown": [
+                {
+                  "rule_id": -1,
+                  "description": "70 rushing yards",
+                  "score": 7.0
+                },
+                {
+                  "rule_id": -1,
+                  "description": "1 rushing TDs",
+                  "score": 6
+                },
+                {
+                  "rule_id": -1,
+                  "description": "3 receiving yards",
+                  "score": 0.3
+                },
+                {
+                  "rule_id": -1,
+                  "description": "1 receiving TDs",
+                  "score": 6
+                },
+                {
+                  "rule_id": -1,
+                  "description": "2 receptions",
+                  "score": 2
+                },
+                {
+                  "rule_id": 0,
+                  "description": "6 timeouts remaining during TD",
+                  "score": -6
+                },
+                {
+                  "rule_id": 0,
+                  "description": "4 timeouts remaining during TD",
+                  "score": -4
+                },
+                {
+                  "rule_id": 5,
+                  "description": "22.0 yard rush",
+                  "score": 12.2
+                },
+                {
+                  "rule_id": 1,
+                  "description": "73.0% offensive snaps",
+                  "score": -6.34
+                }
+              ],
+              "position": "RB"
             },
             "8155": {
               "total": 0,
@@ -15707,7 +15898,7 @@
               "position": "WR"
             }
           },
-          "total": 127.73,
+          "total": 144.89,
           "result": "WIN"
         },
         "8": {
@@ -19812,7 +20003,7 @@
               "position": "K"
             },
             "13743": {
-              "total": 0.0,
+              "total": 0,
               "breakdown": [],
               "position": "BENCH"
             },
@@ -20354,7 +20545,7 @@
             }
           },
           "total": 175.47,
-          "result": "WIN"
+          "result": "LOSS"
         },
         "7": {
           "players": {
@@ -20451,8 +20642,44 @@
               "position": "BENCH"
             },
             "11628": {
-              "total": 0.0,
-              "breakdown": [],
+              "total": 0,
+              "breakdown": [
+                {
+                  "rule_id": -1,
+                  "description": "12 receiving yards",
+                  "score": 1.2
+                },
+                {
+                  "rule_id": -1,
+                  "description": "1 receiving TDs",
+                  "score": 6
+                },
+                {
+                  "rule_id": -1,
+                  "description": "1 receptions",
+                  "score": 1
+                },
+                {
+                  "rule_id": 0,
+                  "description": "6 timeouts remaining during TD",
+                  "score": -6
+                },
+                {
+                  "rule_id": 2,
+                  "description": "1 receptions for a bird team",
+                  "score": 1
+                },
+                {
+                  "rule_id": 1,
+                  "description": "65.0% offensive snaps",
+                  "score": -1.12
+                },
+                {
+                  "rule_id": 6,
+                  "description": "Team lost",
+                  "score": -2.08
+                }
+              ],
               "position": "BENCH"
             },
             "120": {
@@ -20773,9 +21000,60 @@
               "position": "BENCH"
             },
             "8151": {
-              "total": 0.0,
-              "breakdown": [],
-              "position": "BENCH"
+              "total": 51.6,
+              "breakdown": [
+                {
+                  "rule_id": -1,
+                  "description": "177 rushing yards",
+                  "score": 17.7
+                },
+                {
+                  "rule_id": -1,
+                  "description": "2 rushing TDs",
+                  "score": 12
+                },
+                {
+                  "rule_id": -1,
+                  "description": "2 receiving yards",
+                  "score": 0.2
+                },
+                {
+                  "rule_id": -1,
+                  "description": "1 receptions",
+                  "score": 1
+                },
+                {
+                  "rule_id": 0,
+                  "description": "5 timeouts remaining during TD",
+                  "score": -5
+                },
+                {
+                  "rule_id": 0,
+                  "description": "5 timeouts remaining during TD",
+                  "score": -5
+                },
+                {
+                  "rule_id": 5,
+                  "description": "21.0 yard rush",
+                  "score": 12.1
+                },
+                {
+                  "rule_id": 5,
+                  "description": "76.0 yard rush",
+                  "score": 17.6
+                },
+                {
+                  "rule_id": 5,
+                  "description": "22.0 yard TD rush",
+                  "score": 18.2
+                },
+                {
+                  "rule_id": 1,
+                  "description": "75.0% offensive snaps",
+                  "score": -17.2
+                }
+              ],
+              "position": "RB"
             },
             "8155": {
               "total": 0.0,
@@ -20881,8 +21159,8 @@
               "position": "WR/RB/TE"
             }
           },
-          "total": 137.63,
-          "result": "LOSS"
+          "total": 189.23,
+          "result": "WIN"
         },
         "8": {
           "players": {
@@ -25083,7 +25361,7 @@
               "position": "K"
             },
             "13743": {
-              "total": 0.0,
+              "total": 0,
               "breakdown": [],
               "position": "BENCH"
             },
@@ -29700,7 +29978,7 @@
             }
           },
           "total": 52.37,
-          "result": "WIN"
+          "result": "LOSS"
         },
         "6": {
           "players": {
@@ -29824,7 +30102,7 @@
               "position": "K"
             },
             "13743": {
-              "total": 0.0,
+              "total": 0,
               "breakdown": [],
               "position": "BENCH"
             },
@@ -30371,9 +30649,25 @@
               "position": "BENCH"
             },
             "11628": {
-              "total": 0.0,
-              "breakdown": [],
-              "position": "BENCH"
+              "total": 1.22,
+              "breakdown": [
+                {
+                  "rule_id": -1,
+                  "description": "34 receiving yards",
+                  "score": 3.4
+                },
+                {
+                  "rule_id": -1,
+                  "description": "3 receptions",
+                  "score": 3
+                },
+                {
+                  "rule_id": 1,
+                  "description": "19.0% offensive snaps",
+                  "score": -5.18
+                }
+              ],
+              "position": "WR"
             },
             "120": {
               "total": 0.0,
@@ -30625,9 +30919,50 @@
               "position": "BENCH"
             },
             "8151": {
-              "total": 0.0,
-              "breakdown": [],
-              "position": "BENCH"
+              "total": 29.01,
+              "breakdown": [
+                {
+                  "rule_id": -1,
+                  "description": "128 rushing yards",
+                  "score": 12.8
+                },
+                {
+                  "rule_id": -1,
+                  "description": "2 rushing TDs",
+                  "score": 12
+                },
+                {
+                  "rule_id": -1,
+                  "description": "11 receiving yards",
+                  "score": 1.1
+                },
+                {
+                  "rule_id": -1,
+                  "description": "2 receptions",
+                  "score": 2
+                },
+                {
+                  "rule_id": 0,
+                  "description": "5 timeouts remaining during TD",
+                  "score": -5
+                },
+                {
+                  "rule_id": 0,
+                  "description": "3 timeouts remaining during TD",
+                  "score": -3
+                },
+                {
+                  "rule_id": 5,
+                  "description": "33.0 yard TD rush",
+                  "score": 19.3
+                },
+                {
+                  "rule_id": 1,
+                  "description": "74.0% offensive snaps",
+                  "score": -10.19
+                }
+              ],
+              "position": "RB"
             },
             "8155": {
               "total": 0.0,
@@ -30733,8 +31068,8 @@
               "position": "BENCH"
             }
           },
-          "total": 29.3,
-          "result": "LOSS"
+          "total": 59.53,
+          "result": "WIN"
         },
         "8": {
           "players": {
@@ -34417,7 +34752,7 @@
               "position": "BENCH"
             },
             "13743": {
-              "total": 0.0,
+              "total": 0,
               "breakdown": [],
               "position": "BENCH"
             },
@@ -34990,8 +35325,39 @@
               "position": "WR"
             },
             "11628": {
-              "total": 0.0,
-              "breakdown": [],
+              "total": 0,
+              "breakdown": [
+                {
+                  "rule_id": -1,
+                  "description": "6 receiving yards",
+                  "score": 0.6
+                },
+                {
+                  "rule_id": -1,
+                  "description": "1 receiving TDs",
+                  "score": 6
+                },
+                {
+                  "rule_id": -1,
+                  "description": "1 receptions",
+                  "score": 1
+                },
+                {
+                  "rule_id": 0,
+                  "description": "3 timeouts remaining during TD",
+                  "score": -3
+                },
+                {
+                  "rule_id": 1,
+                  "description": "21.0% offensive snaps",
+                  "score": -3.63
+                },
+                {
+                  "rule_id": 6,
+                  "description": "Team lost",
+                  "score": -0.97
+                }
+              ],
               "position": "BENCH"
             },
             "120": {
@@ -35153,8 +35519,34 @@
               "position": "K"
             },
             "8151": {
-              "total": 0.0,
-              "breakdown": [],
+              "total": 0,
+              "breakdown": [
+                {
+                  "rule_id": -1,
+                  "description": "36 rushing yards",
+                  "score": 3.6
+                },
+                {
+                  "rule_id": -1,
+                  "description": "21 receiving yards",
+                  "score": 2.1
+                },
+                {
+                  "rule_id": -1,
+                  "description": "4 receptions",
+                  "score": 4
+                },
+                {
+                  "rule_id": 1,
+                  "description": "74.0% offensive snaps",
+                  "score": -2.52
+                },
+                {
+                  "rule_id": 6,
+                  "description": "Team lost",
+                  "score": -7.18
+                }
+              ],
               "position": "BENCH"
             },
             "8155": {
@@ -38968,7 +39360,7 @@
               "position": "K"
             },
             "13743": {
-              "total": 0.0,
+              "total": 0,
               "breakdown": [],
               "position": "BENCH"
             },
@@ -39831,8 +40223,34 @@
               "position": "K"
             },
             "8151": {
-              "total": 0.0,
-              "breakdown": [],
+              "total": 0,
+              "breakdown": [
+                {
+                  "rule_id": -1,
+                  "description": "69 rushing yards",
+                  "score": 6.9
+                },
+                {
+                  "rule_id": -1,
+                  "description": "15 receiving yards",
+                  "score": 1.5
+                },
+                {
+                  "rule_id": -1,
+                  "description": "4 receptions",
+                  "score": 4
+                },
+                {
+                  "rule_id": 1,
+                  "description": "81.0% offensive snaps",
+                  "score": -2.36
+                },
+                {
+                  "rule_id": 6,
+                  "description": "Team lost",
+                  "score": -10.04
+                }
+              ],
               "position": "BENCH"
             },
             "8155": {
@@ -43694,7 +44112,7 @@
               "position": "K"
             },
             "13743": {
-              "total": 0.0,
+              "total": 0,
               "breakdown": [],
               "position": "BENCH"
             },
@@ -44337,9 +44755,25 @@
               "position": "BENCH"
             },
             "11628": {
-              "total": 0.0,
-              "breakdown": [],
-              "position": "BENCH"
+              "total": 1.84,
+              "breakdown": [
+                {
+                  "rule_id": -1,
+                  "description": "20 receiving yards",
+                  "score": 2.0
+                },
+                {
+                  "rule_id": -1,
+                  "description": "2 receptions",
+                  "score": 2
+                },
+                {
+                  "rule_id": 1,
+                  "description": "46.0% offensive snaps",
+                  "score": -2.16
+                }
+              ],
+              "position": "WR"
             },
             "120": {
               "total": 0.0,
@@ -44536,9 +44970,60 @@
               "position": "K"
             },
             "8151": {
-              "total": 0.0,
-              "breakdown": [],
-              "position": "BENCH"
+              "total": 27.17,
+              "breakdown": [
+                {
+                  "rule_id": -1,
+                  "description": "102 rushing yards",
+                  "score": 10.2
+                },
+                {
+                  "rule_id": -1,
+                  "description": "1 rushing TDs",
+                  "score": 6
+                },
+                {
+                  "rule_id": -1,
+                  "description": "41 receiving yards",
+                  "score": 4.1
+                },
+                {
+                  "rule_id": -1,
+                  "description": "2 receiving TDs",
+                  "score": 12
+                },
+                {
+                  "rule_id": -1,
+                  "description": "4 receptions",
+                  "score": 4
+                },
+                {
+                  "rule_id": 0,
+                  "description": "4 timeouts remaining during TD",
+                  "score": -4
+                },
+                {
+                  "rule_id": 0,
+                  "description": "4 timeouts remaining during TD",
+                  "score": -4
+                },
+                {
+                  "rule_id": 0,
+                  "description": "6 timeouts remaining during TD",
+                  "score": -6
+                },
+                {
+                  "rule_id": 5,
+                  "description": "25.0 yard TD reception",
+                  "score": 19.5
+                },
+                {
+                  "rule_id": 1,
+                  "description": "65.0% offensive snaps",
+                  "score": -14.63
+                }
+              ],
+              "position": "RB"
             },
             "8155": {
               "total": 0,
@@ -44654,7 +45139,7 @@
               "position": "BENCH"
             }
           },
-          "total": 94.24,
+          "total": 123.25,
           "result": "WIN"
         },
         "8": {
@@ -48159,7 +48644,7 @@
               "position": "BENCH"
             },
             "13743": {
-              "total": 0.0,
+              "total": 0,
               "breakdown": [],
               "position": "BENCH"
             },
@@ -52659,7 +53144,7 @@
               "position": "BENCH"
             },
             "13743": {
-              "total": 0.0,
+              "total": 0,
               "breakdown": [],
               "position": "BENCH"
             },
@@ -57478,7 +57963,7 @@
               "position": "BENCH"
             },
             "13743": {
-              "total": 0.0,
+              "total": 0,
               "breakdown": [],
               "position": "BENCH"
             },
@@ -58127,9 +58612,40 @@
               "position": "BENCH"
             },
             "11628": {
-              "total": 0.0,
-              "breakdown": [],
-              "position": "BENCH"
+              "total": 21.42,
+              "breakdown": [
+                {
+                  "rule_id": -1,
+                  "description": "63 receiving yards",
+                  "score": 6.3
+                },
+                {
+                  "rule_id": -1,
+                  "description": "1 receiving TDs",
+                  "score": 6
+                },
+                {
+                  "rule_id": -1,
+                  "description": "4 receptions",
+                  "score": 4
+                },
+                {
+                  "rule_id": 0,
+                  "description": "5 timeouts remaining during TD",
+                  "score": -5
+                },
+                {
+                  "rule_id": 5,
+                  "description": "32.0 yard TD reception",
+                  "score": 20.2
+                },
+                {
+                  "rule_id": 1,
+                  "description": "68.0% offensive snaps",
+                  "score": -10.08
+                }
+              ],
+              "position": "WR"
             },
             "120": {
               "total": 0.0,
@@ -58459,7 +58975,7 @@
               "position": "BENCH"
             }
           },
-          "total": 63.58,
+          "total": 85.0,
           "result": "WIN"
         },
         "8": {
@@ -59270,8 +59786,34 @@
               "position": "BENCH"
             },
             "8150": {
-              "total": 0.0,
-              "breakdown": [],
+              "total": 0,
+              "breakdown": [
+                {
+                  "rule_id": -1,
+                  "description": "14 rushing yards",
+                  "score": 1.4
+                },
+                {
+                  "rule_id": -1,
+                  "description": "1 receiving yards",
+                  "score": 0.1
+                },
+                {
+                  "rule_id": -1,
+                  "description": "1 receptions",
+                  "score": 1
+                },
+                {
+                  "rule_id": 1,
+                  "description": "0.0% offensive snaps",
+                  "score": -2.5
+                },
+                {
+                  "rule_id": 6,
+                  "description": "Team lost",
+                  "score": -0.0
+                }
+              ],
               "position": "BENCH"
             },
             "8196": {
@@ -59485,8 +60027,39 @@
               "position": "BENCH"
             },
             "11586": {
-              "total": 0.0,
-              "breakdown": [],
+              "total": 0,
+              "breakdown": [
+                {
+                  "rule_id": -1,
+                  "description": "107 rushing yards",
+                  "score": 10.7
+                },
+                {
+                  "rule_id": -1,
+                  "description": "3 receiving yards",
+                  "score": 0.3
+                },
+                {
+                  "rule_id": -1,
+                  "description": "2 receptions",
+                  "score": 2
+                },
+                {
+                  "rule_id": 5,
+                  "description": "45.0 yard rush",
+                  "score": 14.5
+                },
+                {
+                  "rule_id": 1,
+                  "description": "0.0% offensive snaps",
+                  "score": -27.5
+                },
+                {
+                  "rule_id": 6,
+                  "description": "Team lost",
+                  "score": -0.0
+                }
+              ],
               "position": "BENCH"
             },
             "11632": {
@@ -59672,7 +60245,23 @@
             },
             "1466": {
               "total": 0.0,
-              "breakdown": [],
+              "breakdown": [
+                {
+                  "rule_id": -1,
+                  "description": "14 receiving yards",
+                  "score": 1.4
+                },
+                {
+                  "rule_id": -1,
+                  "description": "3 receptions",
+                  "score": 3
+                },
+                {
+                  "rule_id": 1,
+                  "description": "0.0% offensive snaps",
+                  "score": -4.4
+                }
+              ],
               "position": "BENCH"
             },
             "2133": {
@@ -59696,8 +60285,44 @@
               "position": "BENCH"
             },
             "421": {
-              "total": 0.0,
-              "breakdown": [],
+              "total": 0,
+              "breakdown": [
+                {
+                  "rule_id": -1,
+                  "description": "126 passing yards",
+                  "score": 5.04
+                },
+                {
+                  "rule_id": -1,
+                  "description": "1 passing TDs",
+                  "score": 4
+                },
+                {
+                  "rule_id": -1,
+                  "description": "12 rushing yards",
+                  "score": 1.2
+                },
+                {
+                  "rule_id": 0,
+                  "description": "4 timeouts remaining during TD",
+                  "score": -4
+                },
+                {
+                  "rule_id": 3,
+                  "description": "Suffered 3 sacks",
+                  "score": 30
+                },
+                {
+                  "rule_id": 1,
+                  "description": "0.0% offensive snaps",
+                  "score": -36.24
+                },
+                {
+                  "rule_id": 6,
+                  "description": "Team lost",
+                  "score": -0.0
+                }
+              ],
               "position": "BENCH"
             },
             "4227": {
@@ -59964,7 +60589,23 @@
           "players": {
             "10229": {
               "total": 0.0,
-              "breakdown": [],
+              "breakdown": [
+                {
+                  "rule_id": -1,
+                  "description": "52 receiving yards",
+                  "score": 5.2
+                },
+                {
+                  "rule_id": -1,
+                  "description": "4 receptions",
+                  "score": 4
+                },
+                {
+                  "rule_id": 1,
+                  "description": "0.0% offensive snaps",
+                  "score": -9.2
+                }
+              ],
               "position": "BENCH"
             },
             "11380": {
@@ -60008,7 +60649,7 @@
               "position": "BENCH"
             },
             "13743": {
-              "total": 0.0,
+              "total": 0,
               "breakdown": [],
               "position": "BENCH"
             },
@@ -60120,12 +60761,27 @@
               "position": "BENCH"
             },
             "LA": {
-              "total": 0.0,
+              "total": 0,
               "breakdown": [
+                {
+                  "rule_id": -1,
+                  "description": "2 interceptions",
+                  "score": 4
+                },
+                {
+                  "rule_id": -1,
+                  "description": "17.0 points allowed",
+                  "score": 1
+                },
                 {
                   "rule_id": 9,
                   "description": "Defense x2",
-                  "score": 0.0
+                  "score": 5.0
+                },
+                {
+                  "rule_id": 6,
+                  "description": "Team lost",
+                  "score": -10.0
                 }
               ],
               "position": "BENCH"
@@ -60263,7 +60919,38 @@
             },
             "8151": {
               "total": 0.0,
-              "breakdown": [],
+              "breakdown": [
+                {
+                  "rule_id": -1,
+                  "description": "60 rushing yards",
+                  "score": 6.0
+                },
+                {
+                  "rule_id": -1,
+                  "description": "1 rushing TDs",
+                  "score": 6
+                },
+                {
+                  "rule_id": -1,
+                  "description": "40 receiving yards",
+                  "score": 4.0
+                },
+                {
+                  "rule_id": -1,
+                  "description": "3 receptions",
+                  "score": 3
+                },
+                {
+                  "rule_id": 0,
+                  "description": "6 timeouts remaining during TD",
+                  "score": -6
+                },
+                {
+                  "rule_id": 1,
+                  "description": "0.0% offensive snaps",
+                  "score": -13.0
+                }
+              ],
               "position": "BENCH"
             },
             "8155": {
@@ -60354,7 +61041,28 @@
             },
             "4046": {
               "total": 0.0,
-              "breakdown": [],
+              "breakdown": [
+                {
+                  "rule_id": -1,
+                  "description": "315 passing yards",
+                  "score": 12.6
+                },
+                {
+                  "rule_id": -1,
+                  "description": "26 rushing yards",
+                  "score": 2.6
+                },
+                {
+                  "rule_id": -1,
+                  "description": "2 interceptions",
+                  "score": -2
+                },
+                {
+                  "rule_id": 1,
+                  "description": "0.0% offensive snaps",
+                  "score": -13.2
+                }
+              ],
               "position": "BENCH"
             },
             "4217": {
@@ -60445,15 +61153,30 @@
               "position": "BENCH"
             },
             "KC": {
-              "total": 0.0,
+              "total": 2.0,
               "breakdown": [
+                {
+                  "rule_id": -1,
+                  "description": "10.0 points allowed",
+                  "score": 4
+                },
                 {
                   "rule_id": 9,
                   "description": "Defense x2",
-                  "score": 0.0
+                  "score": 4.0
+                },
+                {
+                  "rule_id": 10,
+                  "description": "24 sack yards",
+                  "score": 24
+                },
+                {
+                  "rule_id": 3,
+                  "description": "3 sacks",
+                  "score": -30
                 }
               ],
-              "position": "BENCH"
+              "position": "DEF"
             },
             "SF": {
               "total": 0.0,
@@ -60467,7 +61190,7 @@
               "position": "BENCH"
             }
           },
-          "total": 0,
+          "total": 2.0,
           "result": "TBD"
         }
       }
