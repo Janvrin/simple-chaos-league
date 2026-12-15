@@ -1,58 +1,58 @@
 {
   "1": {
-    "wins": 3,
+    "wins": 4,
     "losses": 10,
     "ties": 0,
-    "points_for": 1344.23,
-    "points_against": 1563.96
+    "points_for": 1451.28,
+    "points_against": 1669.6
   },
   "7": {
     "wins": 10,
-    "losses": 3,
-    "ties": 0,
-    "points_for": 1423.57,
-    "points_against": 1398.6
-  },
-  "2": {
-    "wins": 9,
     "losses": 4,
     "ties": 0,
-    "points_for": 1876.53,
-    "points_against": 1461.59
+    "points_for": 1480.47,
+    "points_against": 1474.33
+  },
+  "2": {
+    "wins": 10,
+    "losses": 4,
+    "ties": 0,
+    "points_for": 1995.2,
+    "points_against": 1538.47
   },
   "8": {
-    "wins": 7,
+    "wins": 8,
     "losses": 6,
     "ties": 0,
-    "points_for": 1425.76,
-    "points_against": 1135.55
+    "points_for": 1501.49,
+    "points_against": 1192.45
   },
   "3": {
     "wins": 5,
-    "losses": 8,
+    "losses": 9,
     "ties": 0,
-    "points_for": 1246.53,
-    "points_against": 1328.11
+    "points_for": 1352.17,
+    "points_against": 1435.16
   },
   "4": {
     "wins": 4,
-    "losses": 9,
+    "losses": 10,
     "ties": 0,
-    "points_for": 877.24,
-    "points_against": 1445.6
+    "points_for": 934.01,
+    "points_against": 1513.21
   },
   "5": {
     "wins": 9,
-    "losses": 4,
+    "losses": 5,
     "ties": 0,
-    "points_for": 1468.66,
-    "points_against": 1191.81
+    "points_for": 1545.54,
+    "points_against": 1310.48
   },
   "6": {
-    "wins": 5,
+    "wins": 6,
     "losses": 8,
     "ties": 0,
-    "points_for": 1408.89,
-    "points_against": 1546.19
+    "points_for": 1476.5,
+    "points_against": 1602.96
   }
 }
