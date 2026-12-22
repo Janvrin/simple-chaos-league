@@ -72,8 +72,8 @@
     "name": "Bud Sasser"
   },
   "2747": {
-    "total": 55.0,
-    "high": 12.0,
+    "total": 70.0,
+    "high": 15.0,
     "owner": "1",
     "name": "Jason Myers"
   },
@@ -84,7 +84,7 @@
     "name": "Drew Brees"
   },
   "3198": {
-    "total": 59.49,
+    "total": 64.9,
     "high": 28.46,
     "owner": "1",
     "name": "Derrick Henry"
@@ -108,7 +108,7 @@
     "name": "Brandon Brown-Dukes"
   },
   "5012": {
-    "total": 29.39,
+    "total": 34.87,
     "high": 9.29,
     "owner": "1",
     "name": "Mark Andrews"
@@ -156,13 +156,13 @@
     "name": "Trey McBride"
   },
   "8148": {
-    "total": 239.97,
+    "total": 262.88,
     "high": 56.16,
     "owner": "1",
     "name": "Jameson Williams"
   },
   "8150": {
-    "total": 79.49,
+    "total": 82.81,
     "high": 34.86,
     "owner": "1",
     "name": "Kyren Williams"
@@ -180,7 +180,7 @@
     "name": "Kalil Pimpleton"
   },
   "11563": {
-    "total": 222.29,
+    "total": 231.33,
     "high": 49.38,
     "owner": "2",
     "name": "Bo Nix"
@@ -192,8 +192,8 @@
     "name": "Bucky Irving"
   },
   "11603": {
-    "total": 55.81,
-    "high": 18.9,
+    "total": 79.37,
+    "high": 23.56,
     "owner": "2",
     "name": "AJ Barner"
   },
@@ -204,7 +204,7 @@
     "name": "Rome Odunze"
   },
   "11786": {
-    "total": 104.0,
+    "total": 116.0,
     "high": 19.0,
     "owner": "2",
     "name": "Cam Little"
@@ -228,13 +228,13 @@
     "name": "Emeka Egbuka"
   },
   "12526": {
-    "total": 219.26,
+    "total": 287.86,
     "high": 73.07,
     "owner": "2",
     "name": "Tetairoa McMillan"
   },
   "12961": {
-    "total": 65.0,
+    "total": 75.0,
     "high": 11.0,
     "owner": "2",
     "name": "Ryan Fitzgerald"
@@ -258,7 +258,7 @@
     "name": "Eric Frohnapfel"
   },
   "4034": {
-    "total": 195.84,
+    "total": 224.57,
     "high": 45.78,
     "owner": "2",
     "name": "Christian McCaffrey"
@@ -294,7 +294,7 @@
     "name": "Justin Herbert"
   },
   "6804": {
-    "total": 180.98,
+    "total": 219.99,
     "high": 43.24,
     "owner": "2",
     "name": "Jordan Love"
@@ -306,8 +306,8 @@
     "name": "DeVonta Smith"
   },
   "7543": {
-    "total": 2.75,
-    "high": 2.75,
+    "total": 6.36,
+    "high": 3.61,
     "owner": "2",
     "name": "Travis Etienne"
   },
@@ -318,7 +318,7 @@
     "name": "Javonte Williams"
   },
   "8228": {
-    "total": 194.12,
+    "total": 196.91,
     "high": 62.47,
     "owner": "2",
     "name": "Jaylen Warren"
@@ -330,7 +330,7 @@
     "name": "Aaron Shampklin"
   },
   "9480": {
-    "total": 98.01,
+    "total": 101.13,
     "high": 25.93,
     "owner": "2",
     "name": "Brenton Strange"
@@ -342,7 +342,7 @@
     "name": "Puka Nacua"
   },
   "BUF": {
-    "total": 0.0,
+    "total": -11.0,
     "high": 18.0,
     "owner": "2",
     "name": "Buffalo Bills"
@@ -354,7 +354,7 @@
     "name": "Los Angeles Chargers"
   },
   "SEA": {
-    "total": 38.0,
+    "total": 27.0,
     "high": 13.0,
     "owner": "2",
     "name": "Seattle Seahawks"
@@ -378,19 +378,19 @@
     "name": "MarShawn Lloyd"
   },
   "11583": {
-    "total": 6.38,
+    "total": 7.64,
     "high": 5.75,
     "owner": "3",
     "name": "Jonathon Brooks"
   },
   "11586": {
-    "total": 65.0,
+    "total": 90.6,
     "high": 36.19,
     "owner": "3",
     "name": "Blake Corum"
   },
   "11632": {
-    "total": 193.19,
+    "total": 225.82,
     "high": 49.7,
     "owner": "3",
     "name": "Malik Nabers"
@@ -456,14 +456,14 @@
     "name": "Pig Howard"
   },
   "5189": {
-    "total": 84.0,
+    "total": 90.0,
     "high": 11.0,
     "owner": "3",
     "name": "Eddy Pineiro"
   },
   "5850": {
-    "total": 15.7,
-    "high": 8.66,
+    "total": 37.78,
+    "high": 22.08,
     "owner": "3",
     "name": "Josh Jacobs"
   },
@@ -492,13 +492,13 @@
     "name": "Shawn Poindexter"
   },
   "6806": {
-    "total": 16.09,
+    "total": 18.2,
     "high": 4.89,
     "owner": "3",
     "name": "J.K. Dobbins"
   },
   "7042": {
-    "total": 118.0,
+    "total": 126.0,
     "high": 17.0,
     "owner": "3",
     "name": "Tyler Bass"
@@ -510,13 +510,13 @@
     "name": "Trevor Lawrence"
   },
   "7526": {
-    "total": 108.58,
+    "total": 111.18,
     "high": 39.41,
     "owner": "3",
     "name": "Jaylen Waddle"
   },
   "7547": {
-    "total": 207.84,
+    "total": 210.53,
     "high": 41.34,
     "owner": "3",
     "name": "Amon-Ra St. Brown"
@@ -528,7 +528,7 @@
     "name": "Josh Imatorbhebhe"
   },
   "8676": {
-    "total": 201.45,
+    "total": 219.0,
     "high": 53.16,
     "owner": "3",
     "name": "Rashid Shaheed"
@@ -558,7 +558,7 @@
     "name": "Jason Bean"
   },
   "12489": {
-    "total": 29.21,
+    "total": 34.83,
     "high": 7.85,
     "owner": "4",
     "name": "RJ Harvey"
@@ -612,7 +612,7 @@
     "name": "Davante Adams"
   },
   "3163": {
-    "total": 271.67,
+    "total": 288.25,
     "high": 44.04,
     "owner": "4",
     "name": "Jared Goff"
@@ -630,7 +630,7 @@
     "name": "C.J. Beathard"
   },
   "421": {
-    "total": 130.02,
+    "total": 133.02,
     "high": 33.76,
     "owner": "4",
     "name": "Matthew Stafford"
@@ -660,13 +660,13 @@
     "name": "Drew Belcher"
   },
   "7021": {
-    "total": 21.61,
+    "total": 25.39,
     "high": 8.02,
     "owner": "4",
     "name": "Rico Dowdle"
   },
   "7600": {
-    "total": 51.31,
+    "total": 57.8,
     "high": 12.93,
     "owner": "4",
     "name": "Pat Freiermuth"
@@ -696,13 +696,13 @@
     "name": "Alec Pierce"
   },
   "9509": {
-    "total": 81.99,
+    "total": 91.07,
     "high": 40.25,
     "owner": "4",
     "name": "Bijan Robinson"
   },
   "NE": {
-    "total": 8.0,
+    "total": -7.0,
     "high": 25.0,
     "owner": "4",
     "name": "New England Patriots"
@@ -762,7 +762,7 @@
     "name": "Ashton Jeanty"
   },
   "2216": {
-    "total": 140.06,
+    "total": 155.46,
     "high": 36.98,
     "owner": "5",
     "name": "Mike Evans"
@@ -780,14 +780,14 @@
     "name": "Baker Mayfield"
   },
   "4943": {
-    "total": 79.72,
+    "total": 104.46,
     "high": 34.32,
     "owner": "5",
     "name": "Sam Darnold"
   },
   "4983": {
-    "total": 124.85,
-    "high": 28.48,
+    "total": 153.8,
+    "high": 28.95,
     "owner": "5",
     "name": "DJ Moore"
   },
@@ -798,7 +798,7 @@
     "name": "Kalen Ballage"
   },
   "5045": {
-    "total": 73.52,
+    "total": 83.32,
     "high": 18.53,
     "owner": "5",
     "name": "Courtland Sutton"
@@ -846,13 +846,13 @@
     "name": "Lirim Hajrullahu"
   },
   "8144": {
-    "total": 85.4,
-    "high": 41.75,
+    "total": 130.9,
+    "high": 45.5,
     "owner": "5",
     "name": "Chris Olave"
   },
   "8183": {
-    "total": 283.31,
+    "total": 308.68,
     "high": 64.66,
     "owner": "5",
     "name": "Brock Purdy"
@@ -864,7 +864,7 @@
     "name": "Cameron Dicker"
   },
   "9221": {
-    "total": 247.21,
+    "total": 281.52,
     "high": 64.65,
     "owner": "5",
     "name": "Jahmyr Gibbs"
@@ -894,8 +894,8 @@
     "name": "Cincinnati Bengals"
   },
   "JAX": {
-    "total": 12.0,
-    "high": 14.0,
+    "total": 28.0,
+    "high": 16.0,
     "owner": "5",
     "name": "Jacksonville Jaguars"
   },
@@ -918,7 +918,7 @@
     "name": "Spencer Shrader"
   },
   "12481": {
-    "total": 62.71,
+    "total": 79.41,
     "high": 20.79,
     "owner": "6",
     "name": "Cam Skattebo"
@@ -942,13 +942,13 @@
     "name": "Jeremiyah Love"
   },
   "13414": {
-    "total": 30.66,
+    "total": 31.43,
     "high": 10.84,
     "owner": "6",
     "name": "Kaelon Black"
   },
   "13545": {
-    "total": 65.0,
+    "total": 69.0,
     "high": 18.0,
     "owner": "6",
     "name": "Trey Smack"
@@ -984,7 +984,7 @@
     "name": "Dalton Schultz"
   },
   "5970": {
-    "total": 17.79,
+    "total": 21.53,
     "high": 4.0,
     "owner": "6",
     "name": "Greg Dortch"
@@ -1002,7 +1002,7 @@
     "name": "CeeDee Lamb"
   },
   "7002": {
-    "total": 23.85,
+    "total": 30.98,
     "high": 19.93,
     "owner": "6",
     "name": "Juwan Johnson"
@@ -1026,25 +1026,25 @@
     "name": "Drake London"
   },
   "8131": {
-    "total": 97.48,
+    "total": 100.88,
     "high": 18.48,
     "owner": "6",
     "name": "Isaiah Likely"
   },
   "8138": {
-    "total": 189.28,
+    "total": 206.11,
     "high": 39.66,
     "owner": "6",
     "name": "James Cook"
   },
   "8146": {
-    "total": 115.88,
+    "total": 138.75,
     "high": 47.15,
     "owner": "6",
     "name": "Garrett Wilson"
   },
   "8167": {
-    "total": 251.18,
+    "total": 260.58,
     "high": 68.84,
     "owner": "6",
     "name": "Christian Watson"
@@ -1062,7 +1062,7 @@
     "name": "Zack Kuntz"
   },
   "DEN": {
-    "total": -7.0,
+    "total": -35.0,
     "high": 8.0,
     "owner": "6",
     "name": "Denver Broncos"
@@ -1074,13 +1074,13 @@
     "name": "Houston Texans"
   },
   "LA": {
-    "total": -1.0,
+    "total": -7.0,
     "high": 22.0,
     "owner": "6",
     "name": "Los Angeles Rams"
   },
   "10859": {
-    "total": 109.61,
+    "total": 115.66,
     "high": 32.57,
     "owner": "7",
     "name": "Sam LaPorta"
@@ -1128,13 +1128,13 @@
     "name": "Josh Gordon"
   },
   "12490": {
-    "total": 95.35,
+    "total": 99.71,
     "high": 36.15,
     "owner": "7",
     "name": "Bhayshul Tuten"
   },
   "12711": {
-    "total": 42.0,
+    "total": 51.0,
     "high": 14.0,
     "owner": "7",
     "name": "Tyler Loop"
@@ -1176,7 +1176,7 @@
     "name": "Lamar Jackson"
   },
   "4984": {
-    "total": 383.33,
+    "total": 432.97,
     "high": 52.76,
     "owner": "7",
     "name": "Josh Allen"
@@ -1194,7 +1194,7 @@
     "name": "Peter Pujals"
   },
   "5872": {
-    "total": 240.42,
+    "total": 250.48,
     "high": 40.67,
     "owner": "7",
     "name": "Deebo Samuel Sr."
@@ -1218,7 +1218,7 @@
     "name": "Paul Quessenberry"
   },
   "7553": {
-    "total": 20.81,
+    "total": 31.43,
     "high": 12.5,
     "owner": "7",
     "name": "Kyle Pitts"
@@ -1236,7 +1236,7 @@
     "name": "Kenneth Walker III"
   },
   "8155": {
-    "total": 24.93,
+    "total": 27.23,
     "high": 16.13,
     "owner": "7",
     "name": "Breece Hall"
@@ -1248,19 +1248,19 @@
     "name": "KaVontae Turpin"
   },
   "9487": {
-    "total": 183.33,
+    "total": 188.64,
     "high": 65.22,
     "owner": "7",
     "name": "Parker Washington"
   },
   "9997": {
-    "total": 107.07,
+    "total": 121.67,
     "high": 41.83,
     "owner": "7",
     "name": "Zay Flowers"
   },
   "10236": {
-    "total": 143.83,
+    "total": 144.74,
     "high": 44.86,
     "owner": "8",
     "name": "Dalton Kincaid"
@@ -1272,7 +1272,7 @@
     "name": "Isaiah Bowser"
   },
   "11539": {
-    "total": 83.0,
+    "total": 94.0,
     "high": 15.0,
     "owner": "8",
     "name": "Jake Bates"
@@ -1284,7 +1284,7 @@
     "name": "McCallan Castles"
   },
   "12713": {
-    "total": 54.0,
+    "total": 68.0,
     "high": 17.0,
     "owner": "8",
     "name": "Andy Borregales"
@@ -1296,7 +1296,7 @@
     "name": "JJ Galbreath"
   },
   "13279": {
-    "total": 81.82,
+    "total": 83.04,
     "high": 71.46,
     "owner": "8",
     "name": "Carnell Tate"
@@ -1320,7 +1320,7 @@
     "name": "Hunter Henry"
   },
   "3678": {
-    "total": 91.0,
+    "total": 100.0,
     "high": 14.0,
     "owner": "8",
     "name": "Wil Lutz"
@@ -1338,7 +1338,7 @@
     "name": "Patrick Mahomes"
   },
   "4217": {
-    "total": 213.87,
+    "total": 220.34,
     "high": 31.62,
     "owner": "8",
     "name": "George Kittle"
@@ -1410,20 +1410,20 @@
     "name": "Chase Brown"
   },
   "9488": {
-    "total": 343.02,
+    "total": 356.71,
     "high": 74.92,
     "owner": "8",
     "name": "Jaxon Smith-Njigba"
   },
   "BAL": {
-    "total": 5.0,
-    "high": 8.0,
+    "total": 20.0,
+    "high": 15.0,
     "owner": "8",
     "name": "Baltimore Ravens"
   },
   "DET": {
-    "total": -27.0,
-    "high": 6.0,
+    "total": -17.0,
+    "high": 10.0,
     "owner": "8",
     "name": "Detroit Lions"
   },
@@ -1434,7 +1434,7 @@
     "name": "Kansas City Chiefs"
   },
   "SF": {
-    "total": 49.0,
+    "total": 47.0,
     "high": 34.0,
     "owner": "8",
     "name": "San Francisco 49ers"
