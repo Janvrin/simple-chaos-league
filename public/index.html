@@ -98,6 +98,8 @@
         .matchup-team-score.win { color: #257E2B; }
         .matchup-team-score.loss { color: #972222; }
         .matchup-team-score.tie { color: #a7a543; }
+        .matchup-title { font-weight: 700; font-size: 0.85rem; color: var(--accent); margin-bottom: 4px; text-align: center; }
+        .matchup-team-title { font-weight: 600; font-size: 0.75rem; color: #555; margin-bottom: 2px; text-align: center; }
         .matchup-vs {
             flex-shrink: 0; width: 42px; height: 42px; background: #f5f5f5; border-radius: 50%;
             display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 0.8rem; color: #888; letter-spacing: 1px;
@@ -425,6 +427,9 @@
                         const t2Name = getTeamName(m.team2);
                         const t1Owner = getTeamOwner(m.team1);
                         const t2Owner = getTeamOwner(m.team2);
+                        const t1Title = m.team1Title || "";
+                        const t2Title = m.team2Title || "";
+                        const title = m.title || "";
                         const s1 = scoreWeek ? scoreWeek.teams[m.team1].total : null;
                         const s2 = scoreWeek ? scoreWeek.teams[m.team2].total : null;
                         const r1 = scoreWeek ? scoreWeek.teams[m.team1].result.toLowerCase() : "zero";
@@ -433,13 +438,16 @@
                         html += `
                         <div class="matchup-card" data-matchup-index="${idx}" role="button" tabindex="0" aria-expanded="false">
                             <div class="matchup-card-header">
+                                ${title ? `<div class="matchup-title">${escapeHTML(title)}</div>` : ""}
                                 <div class="matchup-team">
+                                    ${t1Title ? `<div class="matchup-team-title">${escapeHTML(t1Title)}</div>` : ""}
                                     <div class="matchup-team-name" title="${escapeHTML(t1Name)}">${escapeHTML(t1Name)}</div>
                                     <div class="matchup-team-owner"">${standingsData[m.team1] ? standingsData[m.team1].wins + "-" + standingsData[m.team1].losses + "-" + standingsData[m.team1].ties : '0-0-0'}</div>
                                     <div class="matchup-team-score ${r1}">${s1 !== null ? s1 : '—'}</div>
                                 </div>
                                 <div class="matchup-vs">VS</div>
                                 <div class="matchup-team">
+                                    ${t2Title ? `<div class="matchup-team-title">${escapeHTML(t2Title)}</div>` : ""}
                                     <div class="matchup-team-name" title="${escapeHTML(t2Name)}">${escapeHTML(t2Name)}</div>
                                     <div class="matchup-team-owner"">${standingsData[m.team2] ? standingsData[m.team2].wins + "-" + standingsData[m.team2].losses + "-" + standingsData[m.team2].ties : '0-0-0'}</div>
                                     <div class="matchup-team-score ${r2}">${s2 !== null ? s2 : '—'}</div>

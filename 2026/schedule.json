@@ -314,6 +314,39 @@
           "team2": "6"
         }
       ]
+    },
+    "16": {
+      "date": "2026-12-23",
+      "matchups": [
+        {
+          "team1": "2",
+          "team2": "8",
+          "team1Title": "1 Seed",
+          "team2Title": "4 Seed",
+          "title": "Semifinals"
+        },
+        {
+          "team1": "7",
+          "team2": "5",
+          "team1Title": "2 Seed",
+          "team2Title": "3 Seed",
+          "title": "Semifinals"
+        },
+        {
+          "team1": "6",
+          "team2": "4",
+          "team1Title": "5 Seed",
+          "team2Title": "8 Seed",
+          "title": "Toilet Bowl Semifinals"
+        },
+        {
+          "team1": "3",
+          "team2": "1",
+          "team1Title": "6 Seed",
+          "team2Title": "7 Seed",
+          "title": "Toilet Bowl Semifinals"
+        }
+      ]
     }
   }
 }
