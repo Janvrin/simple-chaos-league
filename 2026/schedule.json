@@ -347,6 +347,38 @@
           "title": "Toilet Bowl Semifinals"
         }
       ]
-    }
+    },
+    "17": {
+      "date": "2026-12-30",
+      "matchups": [
+        {
+          "team1": "2",
+          "team2": "7",
+          "team1Title": "1 Seed",
+          "team2Title": "2 Seed",
+          "title": "1st Place Match"
+        },
+        {
+          "team1": "8",
+          "team2": "5",
+          "team1Title": "4 Seed",
+          "team2Title": "3 Seed",
+          "title": "3rd Place Match"
+        },
+        {
+          "team1": "6",
+          "team2": "3",
+          "team1Title": "5 Seed",
+          "team2Title": "6 Seed",
+          "title": "5th Place Match"
+        },
+        {
+          "team1": "4",
+          "team2": "1",
+          "team1Title": "8 Seed",
+          "team2Title": "7 Seed",
+          "title": "7th Place Match"
+        }
+      ]
   }
 }
